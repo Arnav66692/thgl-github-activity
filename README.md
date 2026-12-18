@@ -74,4 +74,4 @@ The optional comparison command checks for exact equality with the reference run
 
 ## Scope and attribution
 
-Data are from [Temporal Graph Benchmark, thgl-github](https://tgb.complexdatalab.com/docs/thg/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Local conversion changes the storage layout, preserves official IDs after verifying first-occurrence order, and materializes the released sampler responses. This directory includes no dataset, trained model, per-query output or user identifiers. See the report for references, limitations and AI assistance.
+Data are from [Temporal Graph Benchmark, thgl-github](https://tgb.complexdatalab.com/docs/thg/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Local conversion changes the storage layout, preserves official IDs after verifying first-occurrence order, and materializes the released sampler responses. This directory includes no dataset, trained model, per-query output or user identifiers. See the report for references and limitations.
